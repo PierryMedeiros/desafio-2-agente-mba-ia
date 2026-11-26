@@ -20,7 +20,7 @@ Entregar, num fork público do repositório base:
 
 O repositório base não traz nenhum agente, workflow ou API, e esse vácuo é proposital: isso é a sua entrega. Ele traz o mundo ao redor, que o avaliador usa na correção.
 
-Repositório base: https://github.com/devfullcycle/REPO-A-DEFINIR
+Repositório base: https://github.com/devfullcycle/mba-ia-desafio-esteira-de-acessos
 
 Os dados:
 
